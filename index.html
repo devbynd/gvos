@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Valley Oral Surgery and Dental Implant Center | Homepage preview</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#06652A}
+a:hover{color:#0B3325}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #06752E;outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:#FFFFFF}
+.display{font-family:'Playfair Display',Georgia,serif;font-weight:500;letter-spacing:-.01em}
+.eyebrow{display:block;font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#06752E}
+.nav-link{color:#FFFFFF;text-decoration:none;opacity:.92}
+.nav-link:hover{color:#FFFFFF;opacity:1;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 30px;border-radius:10px;font-size:20px;font-weight:700;text-decoration:none;white-space:nowrap;transition:background-color .15s ease,color .15s ease}
+.btn-deep{background:#06752E;color:#FFFFFF}
+.btn-deep:hover{background:#0B3325;color:#FFFFFF}
+.btn-line{border:1.5px solid #111511;color:#111511}
+.btn-line:hover{background:#111511;color:#FFFFFF}
+.btn-leaf{background:#A9D86E;color:#0B3325}
+.btn-leaf:hover{background:#BDE589;color:#0B3325}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#FFFFFF}
+.btn-ghost:hover{background:#FFFFFF;color:#0B3325}
+.quick{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px;padding:0 20px;background:#FFFFFF;border-radius:18px;box-shadow:0 6px 20px rgba(11,51,37,.08);color:#111511;text-decoration:none;font-weight:700;font-size:20px}
+.quick:hover{color:#06752E}
+.quick svg{flex:none;color:#06752E;transition:transform .15s ease}
+.quick:hover svg{transform:translateX(4px)}
+.arch{position:relative;height:660px;border-radius:66% 34% 22px 22px / 52% 30% 22px 22px;overflow:hidden;background:#0B3325;box-shadow:0 40px 80px rgba(11,51,37,.18)}
+.dome{position:absolute;left:-12%;right:-8%;bottom:0;height:86%;background:#EEF5E4;border-radius:54% 46% 0 0 / 100% 88% 0 0}
+.arch-wrap{position:relative}
+.arch-echo{position:absolute;inset:-26px 26px 26px -26px;border:2px solid #A9D86E;border-radius:66% 34% 22px 22px / 52% 30% 22px 22px;transform:rotate(-3deg)}
+.slide-img{transform:scale(1.06);transition:transform 7s ease-out}
+.slide.on .slide-img{transform:scale(1)}
+.slide{position:absolute;inset:0;transition:opacity 1.4s ease}
+.slide-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide-scrim{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(11,51,37,0) 0%,rgba(11,51,37,.85) 100%)}
+.slide-msg{position:absolute;left:40px;right:40px;bottom:36px;margin:0;color:#FFFFFF;font-family:'Playfair Display',Georgia,serif;font-size:34px;line-height:1.15}
+.bar{flex:1;height:4px;border:0;padding:0;border-radius:2px;cursor:pointer;position:relative}
+.bar::before{content:"";position:absolute;left:0;right:0;top:-20px;bottom:-20px}
+.ctl{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:48px;padding:0 16px;border-radius:10px;border:1.5px solid #111511;background:#FFFFFF;color:#111511;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.ctl:hover{background:#111511;color:#FFFFFF}
+.card{display:flex;flex-direction:column;text-decoration:none;color:#111511}
+.card-img{position:relative;width:100%;aspect-ratio:4 / 3;border-radius:12px;overflow:hidden;background:#EEF5E4}
+.card-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.03)}
+.card:hover .card-title{color:#06752E}
+.svc-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 0;border-top:1px solid #D3DDD0;color:#111511;text-decoration:none}
+.svc-row:hover{color:#06752E}
+.review-arrow{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:10px;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#FFFFFF;cursor:pointer}
+.review-arrow:hover{background:#FFFFFF;color:#0B3325}
+.review-pause{min-height:56px;padding:0 20px;border-radius:10px;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#FFFFFF;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.review-pause:hover{background:#FFFFFF;color:#0B3325}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+.quote-fade{animation:qf .8s ease both}
+@keyframes qf{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.slide-img{transform:none !important;transition:none !important}.slide,.reveal,.card-img img,.quick svg{transition:none}.reveal{opacity:1;transform:none}.quote-fade{animation:none}}
+.menu-toggle{display:none}
+.mobile-bar{display:none}
+@media (max-width:1040px){.desktop-only{display:none !important}.menu-toggle{display:inline-flex}}
+.hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px;align-items:end}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}
+@media (max-width:1000px){.hero-grid,.split{grid-template-columns:minmax(0,1fr);gap:48px}.arch{height:560px}}
+@media (max-width:820px){.cols3{grid-template-columns:minmax(0,1fr)}.arch{height:460px}.slide-msg{font-size:27px;left:28px;right:28px}}
+@media (max-width:640px){.mobile-bar{display:grid}}
+</style>
+<style>[hidden]{display:none !important}</style>
+</head>
+<body>
+<div style="font-family: 'Source Sans 3', system-ui, sans-serif; color: #111511; font-size: 21px; line-height: 1.6; background: #FFFFFF; overflow-x: clip">
+
+<header class="dark" style="background: #0B3325">
+<div style="max-width: 1360px; margin: 0 auto; padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="https://greenvalleyos.com/" aria-label="Green Valley Oral Surgery and Dental Implant Center home" style="display: flex; align-items: center; color: #FFFFFF; text-decoration: none">
+<img src="images/logo.svg" alt="" style="display: block; height: 68px; width: auto">
+</a>
+<nav class="desktop-only" aria-label="Main" style="display: flex; gap: 30px; font-size: 19px; font-weight: 500">
+<a class="nav-link" href="https://greenvalleyos.com/services/">Services</a>
+<a class="nav-link" href="https://greenvalleyos.com/meet-the-doctors/">Meet the Doctors</a>
+<a class="nav-link" href="https://greenvalleyos.com/patient-resources/">Patient Resources</a>
+<a class="nav-link" href="https://greenvalleyos.com/referring-doctors/">Referring doctors</a>
+<a class="nav-link" href="https://greenvalleyos.com/blog/">Blog</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<a class="btn btn-leaf desktop-only" href="tel:+17078003114" style="min-height: 46px; font-size: 19px">(707) 800-3114</a>
+<button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" style="min-height: 46px; padding: 0 20px; align-items: center; background: rgba(255,255,255,.14); color: #FFFFFF; border: 1px solid rgba(255,255,255,.65); border-radius: 999px; font: inherit; font-size: 19px; font-weight: 600; cursor: pointer">Menu</button>
+</div>
+</div>
+<nav id="mobile-nav" hidden aria-label="Mobile" style="display: flex; flex-direction: column; padding: 0 32px 12px; font-weight: 500">
+<a class="nav-link" href="https://greenvalleyos.com/services/" style="padding: 10px 0">Services</a>
+<a class="nav-link" href="https://greenvalleyos.com/meet-the-doctors/" style="padding: 10px 0">Meet the Doctors</a>
+<a class="nav-link" href="https://greenvalleyos.com/patient-resources/" style="padding: 10px 0">Patient Resources</a>
+<a class="nav-link" href="https://greenvalleyos.com/referring-doctors/" style="padding: 10px 0">Referring doctors</a>
+<a class="nav-link" href="https://greenvalleyos.com/blog/" style="padding: 10px 0">Blog</a>
+</nav>
+</header>
+
+<section aria-labelledby="hero-heading" style="position: relative; background: #FFFFFF; overflow: hidden">
+<div class="dome" aria-hidden="true"></div>
+<div class="hero-grid" style="position: relative; max-width: 1360px; margin: 0 auto; padding: 72px 32px 72px; box-sizing: border-box; align-items: center">
+
+<div>
+<span class="eyebrow">Oral surgery and dental implants in Fairfield</span>
+<h1 id="hero-heading" class="display" style="margin: 20px 0 0; font-size: clamp(52px, 6vw, 88px); line-height: 1.02; color: #111511">Restore confidence in your smile</h1>
+<p style="margin: 24px 0 0; max-width: 26em; font-size: 23px; line-height: 1.5; color: #2E3A33">Board certified surgeons, evening and Saturday hours, and most insurance accepted.</p>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn btn-deep" href="#request">Request an Appointment</a>
+<a class="btn btn-line" href="tel:+17078003114">Call (707) 800-3114</a>
+</div>
+<nav aria-label="Quick links" style="margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<a class="quick" href="https://greenvalleyos.com/patient-resources/">New Patients<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="quick" href="https://greenvalleyos.com/meet-the-doctors/">Meet the Doctors<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="quick" href="tel:+17078003114">Emergency Care<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="quick" href="https://greenvalleyos.com/services/">Our Services<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="quick" href="https://greenvalleyos.com/patient-resources/financing-your-care/">Insurance and Financing<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="quick" href="#reviews">Patient Reviews<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</nav>
+</div>
+
+<div>
+<div class="arch-wrap">
+<div class="arch-echo" aria-hidden="true"></div>
+<div class="arch" role="region" aria-roledescription="carousel" aria-label="Why patients choose Green Valley">
+<div class="slide on" aria-hidden="false" style="opacity: 1">
+<img class="slide-img" src="images/slide1-surgeon-headlight.jpg" alt="Oral surgeon wearing a surgical headlight" style="object-position: 54% 40%">
+<div class="slide-scrim"></div>
+<p class="slide-msg">Doctor owned, with care that feels personal</p>
+</div>
+<div class="slide" aria-hidden="true" style="opacity: 0">
+<img class="slide-img" src="images/slide2-family-southasian.jpg" alt="Smiling family of three generations posing together" style="object-position: 50% 10%">
+<div class="slide-scrim"></div>
+<p class="slide-msg">Evening and Saturday appointments</p>
+</div>
+<div class="slide" aria-hidden="true" style="opacity: 0">
+<img class="slide-img" src="images/slide-doctor-patient.jpg" alt="Smiling older patient checking her smile in a mirror with a dental provider" style="object-position: 62% 30%">
+<div class="slide-scrim"></div>
+<p class="slide-msg">More surgeons, so you are seen sooner</p>
+</div>
+<div class="slide" aria-hidden="true" style="opacity: 0">
+<img class="slide-img" src="images/slide3-family-black.jpg" alt="Smiling family sitting close together at home" style="object-position: 62% 20%">
+<div class="slide-scrim"></div>
+<p class="slide-msg">In network with most insurance plans</p>
+</div>
+<div class="slide" aria-hidden="true" style="opacity: 0">
+<img class="slide-img" src="images/slide5-xray-monitor.jpg" alt="Panoramic dental x-ray on a monitor" style="object-position: 60% 30%">
+<div class="slide-scrim"></div>
+<p class="slide-msg">Modern technology for careful planning</p>
+</div>
+</div>
+</div>
+<div style="display: flex; align-items: center; gap: 20px; padding: 34px 0 0">
+<span id="slide-count" style="font-weight: 700; font-size: 18px; min-width: 3.4em; font-variant-numeric: tabular-nums">01 / 05</span>
+<div style="flex: 1; display: flex; gap: 8px">
+<span id="dots" style="display: contents"></span>
+</div>
+<button class="ctl" type="button" id="slides-toggle">Pause</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<main>
+<section aria-labelledby="services-heading" style="background: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 104px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 32px; margin-bottom: 44px">
+<div><span class="eyebrow">Services</span><h2 id="services-heading" class="display" style="margin: 14px 0 0; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05; color: #111511">Everything in one place</h2></div>
+<a class="btn btn-line" href="https://greenvalleyos.com/services/">All Services</a>
+</div>
+<div class="cols3">
+<a class="card" href="https://greenvalleyos.com/dental-implants/">
+<div class="card-img"><img src="images/tile-implants.jpg" alt="Model of a dental implant between natural teeth" style="object-position: 55% 50%"></div>
+<span class="display card-title" style="margin-top: 22px; font-size: 32px; line-height: 1.15">Dental implants</span>
+<span style="margin-top: 6px; color: #2E3A33">Strong, natural looking replacement teeth.</span>
+</a>
+<a class="card" href="https://greenvalleyos.com/services/dental-implants/implant-supported-overdenture/">
+<div class="card-img"><img src="images/tile-dentures.jpg" alt="Smiling older man with a confident smile" style="object-position: 50% 35%"></div>
+<span class="display card-title" style="margin-top: 22px; font-size: 32px; line-height: 1.15">Implant supported dentures</span>
+<span style="margin-top: 6px; color: #2E3A33">Secure teeth so you can eat and smile with ease.</span>
+</a>
+<div style="display: flex; flex-direction: column">
+<a class="svc-row" href="https://greenvalleyos.com/services/tooth-extractions/"><span><span class="display" style="display: block; font-size: 28px; line-height: 1.2">Tooth extractions</span><span style="color: #2E3A33">Gentle, with a plan for what comes next.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="svc-row" href="https://greenvalleyos.com/services/bone-grafting/"><span><span class="display" style="display: block; font-size: 28px; line-height: 1.2">Bone grafting</span><span style="color: #2E3A33">Builds up the jaw for implants.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="svc-row" href="https://greenvalleyos.com/services/" style="border-bottom: 1px solid #D3DDD0"><span><span class="display" style="display: block; font-size: 28px; line-height: 1.2">Wisdom teeth and more</span><span style="color: #2E3A33">Jaw surgery, TMJ care and other procedures.</span></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="comfort-heading" style="background: #EEF5E4">
+<div class="split" style="max-width: 1360px; margin: 0 auto; padding: 104px 32px">
+<div><span class="eyebrow">Comfort and safety</span><h2 id="comfort-heading" class="display" style="margin: 14px 0 0; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05; color: #111511">Your comfort comes first</h2></div>
+<div style="display: flex; flex-direction: column">
+<div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 24px 0; border-top: 1px solid #BFD0B5"><span class="display" style="font-size: 28px; color: #06752E">01</span><div><h3 style="margin: 0; font-size: 24px">Sedation in office</h3><p style="margin: 4px 0 0; color: #2E3A33">IV sedation and general anesthesia, right here.</p></div></div>
+<div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 24px 0; border-top: 1px solid #BFD0B5"><span class="display" style="font-size: 28px; color: #06752E">02</span><div><h3 style="margin: 0; font-size: 24px">Closely monitored</h3><p style="margin: 4px 0 0; color: #2E3A33">We watch over you during and after surgery.</p></div></div>
+<div style="display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 24px 0; border-top: 1px solid #BFD0B5; border-bottom: 1px solid #BFD0B5"><span class="display" style="font-size: 28px; color: #06752E">03</span><div><h3 style="margin: 0; font-size: 24px">Urgent care</h3><p style="margin: 4px 0 0; color: #2E3A33">In pain? We try to see you the same day.</p></div></div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="doctors-heading" style="background: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 120px 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 32px; margin-bottom: 44px">
+<div><span class="eyebrow">Our surgeons</span><h2 id="doctors-heading" class="display" style="margin: 14px 0 0; max-width: 14em; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05; color: #111511">Experienced and board certified</h2><p style="margin: 12px 0 0; color: #2E3A33">Our team includes military veterans.</p></div>
+<a class="btn btn-deep" href="https://greenvalleyos.com/meet-the-doctors/">Meet the Doctors</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 32px">
+<article style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; align-items: end">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; background: #0B3325; color: #A9D86E; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', Georgia, serif; font-size: 56px">KS</div>
+<div style="padding-bottom: 8px; border-bottom: 1px solid #D3DDD0"><h3 class="display" style="margin: 0; font-size: 30px; line-height: 1.15">Khurram Shahzad, DDS, MD</h3><p style="margin: 8px 0 16px; color: #2E3A33">Board certified oral surgeon with dental and medical degrees.</p></div>
+</article>
+<article style="display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; align-items: end">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; border-radius: 12px; background: #0B3325; color: #A9D86E; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', Georgia, serif; font-size: 56px">J</div>
+<div style="padding-bottom: 8px; border-bottom: 1px solid #D3DDD0"><h3 class="display" style="margin: 0; font-size: 30px; line-height: 1.15">Dr. Johnston, DDS</h3><p style="margin: 8px 0 16px; color: #2E3A33">Board certified oral surgeon, fellowship trained at Duke University.</p></div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="reviews" class="dark" aria-labelledby="reviews-heading" style="background: #0B3325; color: #FFFFFF; overflow: hidden">
+<div class="reveal" id="reviews-inner" style="max-width: 1100px; margin: 0 auto; padding: 120px 32px; text-align: center">
+<span class="eyebrow" style="color: #A9D86E">Patient reviews</span>
+<h2 id="reviews-heading" class="display" style="margin: 14px 0 0; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05">What our patients say</h2>
+<figure aria-live="polite" style="margin: 48px auto 0; max-width: 900px; min-height: 280px">
+<div class="quote-fade" id="rv-box">
+<span role="img" aria-label="5 out of 5 stars" style="display: block; color: #A9D86E; font-size: 26px; letter-spacing: 4px; line-height: 1">★★★★★</span>
+<blockquote id="rv-quote" class="display" style="margin: 26px 0 0; font-size: clamp(27px, 2.8vw, 38px); line-height: 1.35"></blockquote>
+<figcaption style="margin-top: 28px; line-height: 1.4"><span id="rv-name" style="display: block; font-weight: 700"></span><span id="rv-note" style="color: #C9DCC0"></span></figcaption>
+</div>
+</figure>
+<div style="margin-top: 44px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px">
+<button class="review-arrow" type="button" aria-label="Previous review" id="rv-prev"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<span id="rv-count" style="min-width: 4.5em; font-weight: 600; font-variant-numeric: tabular-nums"></span>
+<button class="review-arrow" type="button" aria-label="Next review" id="rv-next"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button class="review-pause" type="button" id="rv-toggle">Pause reviews</button>
+</div>
+<a href="https://www.google.com/maps/place/Green+Valley+Oral+Surgery+%26+Dental+Implant+Center/@38.2168581,-122.1497865,17z" style="display: inline-block; margin-top: 28px; color: #FFFFFF; font-weight: 600; text-underline-offset: 5px">Read more reviews on Google</a>
+</div>
+</section>
+
+<section aria-labelledby="cost-heading" style="background: #FFFFFF">
+<div class="split" style="max-width: 1360px; margin: 0 auto; padding: 120px 32px">
+<div><span class="eyebrow">Insurance and financing</span><h2 id="cost-heading" class="display" style="margin: 14px 0 0; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05; color: #111511">Clear costs, easy financing</h2>
+<p style="margin: 20px 0 0; color: #2E3A33">Know your costs before treatment. We bill your insurance for you.</p>
+<a class="btn btn-deep" href="https://greenvalleyos.com/patient-resources/financing-your-care/" style="margin-top: 28px">View Payment Options</a></div>
+<div style="background: #EEF5E4; border-radius: 12px; padding: 40px">
+<h3 style="margin: 0; font-size: 22px">In network with most plans, including</h3>
+<p class="display" style="margin: 14px 0 0; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.4">Aetna, Ameritas, Careington, Cigna, Delta Dental, DentalPlans, Guardian, Humana, MetLife, Principal, Renaissance and Tricare.</p>
+<p style="margin: 22px 0 0; padding-top: 22px; border-top: 1px solid #BFD0B5; color: #2E3A33">Financing through CareCredit, Cherry and LendingClub.</p>
+</div>
+</div>
+</section>
+
+<section id="request" aria-labelledby="request-heading" style="background: #0B3325">
+<div style="max-width: 1360px; margin: 0 auto; padding: 112px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 56px; align-items: start">
+<div class="dark" style="color: #FFFFFF">
+<span class="eyebrow" style="color: #A9D86E">Visit us</span>
+<h2 id="request-heading" class="display" style="margin: 14px 0 0; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.05">Our Fairfield office</h2>
+<p style="margin: 28px 0 0">5140 Business Center Drive, Suite 120<br>Fairfield, CA 94534</p>
+<p style="margin: 18px 0 0">Mon, Tue, Fri 7:30 am to 4:00 pm<br>Wed, Thu 7:30 am to 7:00 pm<br>Sat 7:30 am to 12:00 pm</p>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn btn-leaf" href="tel:+17078003114">Call (707) 800-3114</a>
+<a class="btn btn-ghost" href="https://www.google.com/maps/place/Green+Valley+Oral+Surgery+%26+Dental+Implant+Center/@38.2168581,-122.1497865,17z">Get directions</a>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 40px">
+<h3 class="display" style="margin: 0 0 22px; font-size: 32px; line-height: 1.15">Request an appointment</h3>
+<p role="status" id="form-sent" hidden style="margin: 0; padding: 16px 20px; background: #EEF5E4; border-radius: 14px; font-weight: 600">Thank you. Our office will contact you shortly.</p>
+<form id="request-form" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="gv-name" style="font-weight: 600; font-size: 19px">Full name</label><input id="gv-name" type="text" name="name" autocomplete="name" required="" style="min-height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid #6C8360; border-radius: 10px; font: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="gv-phone" style="font-weight: 600; font-size: 19px">Phone number</label><input id="gv-phone" type="tel" name="phone" autocomplete="tel" required="" style="min-height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid #6C8360; border-radius: 10px; font: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1"><label for="gv-email" style="font-weight: 600; font-size: 19px">Email address</label><input id="gv-email" type="email" name="email" autocomplete="email" required="" style="min-height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid #6C8360; border-radius: 10px; font: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px; grid-column: 1 / -1"><label for="gv-need" style="font-weight: 600; font-size: 19px">Reason for your visit</label><select id="gv-need" name="need" style="min-height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid #6C8360; border-radius: 10px; font: inherit; background: #FFFFFF"><option>Dental implants</option><option>Implant supported dentures</option><option>Tooth extraction</option><option>Wisdom teeth removal</option><option>Referral from my dentist</option><option>Other</option></select></div>
+<button class="btn btn-deep" type="submit" style="grid-column: 1 / -1; border: 0; font: inherit; font-weight: 700; cursor: pointer">Submit Request</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+
+<footer class="dark" style="background: #111511; color: #D9DED9; font-size: 19px">
+<div style="max-width: 1360px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px">
+<span>Copyright 2026 Green Valley Oral Surgery and Dental Implant Center</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 24px">
+<a href="mailto:info@greenvalleyos.com" style="color: #FFFFFF">info@greenvalleyos.com</a>
+<a href="https://www.facebook.com/greenvalleyoralsurgeons" style="color: #FFFFFF">Facebook</a>
+<a href="https://www.instagram.com/greenvalleyoralsurgeons/" style="color: #FFFFFF">Instagram</a>
+<a href="https://greenvalleyos.com/privacy-policy/" style="color: #FFFFFF">Privacy policy</a>
+<a href="https://bynddigital.co/" style="color: #FFFFFF">Developed by BYND Digital</a>
+</span>
+</div>
+</footer>
+
+<div class="mobile-bar dark" style="position: sticky; bottom: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 8px 16px; background: #0B3325">
+<a class="btn btn-leaf" href="tel:+17078003114" style="padding: 0 8px; min-height: 48px">Call</a>
+<a class="btn btn-ghost" href="sms:+17078003114" style="padding: 0 8px; min-height: 48px">Text</a>
+<a class="btn btn-ghost" href="#request" style="padding: 0 8px; min-height: 48px">Request</a>
+</div>
+
+</div>
+<script>
+(function(){
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var t=document.getElementById('menu-toggle'),mn=document.getElementById('mobile-nav');
+t.addEventListener('click',function(){var o=mn.hidden;mn.hidden=!o;t.setAttribute('aria-expanded',o?'true':'false');t.textContent=o?'Close':'Menu';});
+var slides=[].slice.call(document.querySelectorAll('.arch .slide')),labels=['Doctor owned','Evenings and Saturdays','More surgeons','Insurance','Technology'];
+var cur=0,sp=reduce,dw=document.getElementById('dots'),cnt=document.getElementById('slide-count'),st=document.getElementById('slides-toggle'),bars=[];
+labels.forEach(function(m,i){var b=document.createElement('button');b.className='bar';b.type='button';b.setAttribute('aria-label','Show slide '+(i+1)+': '+m);b.addEventListener('click',function(){sp=true;show(i);});dw.appendChild(b);bars.push(b);});
+function show(i){cur=i;slides.forEach(function(s,k){var on=k===i;s.classList.toggle('on',on);s.style.opacity=on?1:0;s.setAttribute('aria-hidden',on?'false':'true');});
+bars.forEach(function(b,k){b.style.background=k===i?'#06752E':'#D3DDD0';b.setAttribute('aria-current',k===i?'true':'false');});cnt.textContent='0'+(i+1)+' / 05';st.textContent=sp?'Play':'Pause';}
+st.addEventListener('click',function(){sp=!sp;show(cur);});
+setInterval(function(){if(!sp)show((cur+1)%slides.length);},6000);show(0);
+var list=[
+      { quote: '"The staff was great, very kind and helpful. They were reassuring about the procedure and talked me through the whole process. I felt very at ease."', name: 'James R. Parker', note: 'Google review' },
+      { quote: '"I had an amazing experience getting my wisdom teeth removed by Dr. Khurram Shahzad and his team. From start to finish, they made me completely comfortable and at ease."', name: 'Christina Gamble', note: 'Patient of Dr. Shahzad' },
+      { quote: '"Dr. Johnston was very kind, knowledgeable and thorough. My son had very little pain afterwards and healed very well and fast!"', name: 'E D', note: 'Review of Dr. Johnston' },
+      { quote: '"Dr. Shahzad made the process painless and comfortable."', name: 'Don Corbett', note: 'Patient of Dr. Shahzad' },
+      { quote: '"Was very nervous going into the wisdom tooth extraction. Everyone was so nice here. This was the best experience I have had at a dentist. Highly recommend this place to everyone"', name: 'Trevor Liebschutz', note: 'Google review' },
+      { quote: '"...Making my Oral Surgery very pleasant and extremely efficient."', name: 'Bobby Puri', note: 'Google review' },
+      { quote: '"They are amazing they are fast and they are efficient. And super nice which I appreciate."', name: 'Shy G', note: 'Google review' }
+    ];
+var r=0,rp=reduce,q=document.getElementById('rv-quote'),nm=document.getElementById('rv-name'),nt=document.getElementById('rv-note'),rc=document.getElementById('rv-count'),rt=document.getElementById('rv-toggle'),box=document.getElementById('rv-box');
+function rv(i){r=(i+list.length)%list.length;q.textContent=list[r].quote;nm.textContent=list[r].name;nt.textContent=list[r].note;rc.textContent=(r+1)+' of '+list.length;rt.textContent=rp?'Play reviews':'Pause reviews';
+if(!reduce){box.classList.remove('quote-fade');void box.offsetWidth;box.classList.add('quote-fade');}}
+document.getElementById('rv-prev').addEventListener('click',function(){rp=true;rv(r-1);});
+document.getElementById('rv-next').addEventListener('click',function(){rp=true;rv(r+1);});
+rt.addEventListener('click',function(){rp=!rp;rv(r);});
+setInterval(function(){if(!rp)rv(r+1);},9000);rv(0);
+var ri=document.getElementById('reviews-inner');
+if(reduce||!('IntersectionObserver' in window)){ri.classList.add('in');}else{var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting;})){ri.classList.add('in');io.disconnect();}},{threshold:0.15});io.observe(document.getElementById('reviews'));}
+var f=document.getElementById('request-form');f.addEventListener('submit',function(e){e.preventDefault();f.hidden=true;document.getElementById('form-sent').hidden=false;});
+})();
+</script>
+</body>
+</html>
