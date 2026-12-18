@@ -565,5 +565,10 @@ if(reduce||!('IntersectionObserver' in window)){ri.classList.add('in');}else{var
 var f=document.getElementById('request-form');f.addEventListener('submit',function(e){e.preventDefault();f.hidden=true;document.getElementById('form-sent').hidden=false;});
 })();
 </script>
+<script>
+(function(){function stop(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(h.charAt(0)==='#')return;e.preventDefault();}
+document.addEventListener('click',stop,true);document.addEventListener('auxclick',stop,true);
+document.querySelectorAll('a[href]').forEach(function(a){if((a.getAttribute('href')||'').charAt(0)!=='#'){a.removeAttribute('target');}});})();
+</script>
 </body>
 </html>
