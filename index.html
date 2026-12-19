@@ -125,8 +125,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media (max-width:1100px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-brand{grid-column:1 / -1}}
 @media (max-width:640px){.ft-grid{grid-template-columns:minmax(0,1fr);padding-top:56px}.ft-cta-in{padding:40px 24px}}
 .hero-media{position:relative}
+@media (min-width:1001px){.hero-grid{position:static !important;height:calc(100vh - 100px - 2 * clamp(24px,4vh,56px));max-height:900px;min-height:520px !important;padding-top:clamp(24px,4vh,56px) !important;padding-bottom:clamp(24px,4vh,56px) !important}
+.hero-grid h1{font-size:clamp(38px,min(4.2vw,6.4vh),64px) !important;margin-top:clamp(8px,1.6vh,16px) !important}
+.hero-grid h1+p{font-size:clamp(19px,2.4vh,22px) !important;margin-top:clamp(10px,2vh,20px) !important}
+.hero-grid h1+p+div{margin-top:clamp(14px,2.8vh,28px) !important}
+.hero-grid nav[aria-label="Quick links"]{margin-top:clamp(16px,3.4vh,36px) !important;gap:10px !important}
+.hero-grid .quick{min-height:clamp(50px,6.6vh,68px);font-size:clamp(17px,2.1vh,20px)}
+.hero-grid .btn{min-height:clamp(50px,6.4vh,60px)}
+.hero-grid .eyebrow{font-size:clamp(14px,1.8vh,17px)}}
+@media (min-width:1001px) and (max-width:1240px){.hero-grid{height:calc(100vh - 88px - 2 * clamp(24px,4vh,56px))}}
 .dome{display:none}
-@media (min-width:1001px){.dome{display:none}.hero-grid{min-height:780px}.hero-media{position:absolute;top:0;right:0;bottom:0;width:52%}.hero-grid>div:first-child{position:relative;z-index:2;max-width:min(600px,40vw)}.hero-media .arch-wrap{position:absolute;inset:0}.arch{position:absolute;inset:0;height:auto;border-radius:38% 0 0 38% / 50% 0 0 50%;box-shadow:none}.arch-swoosh{inset:-60px 0 -60px -40px;border:0;border-left:26px solid #A9D86E;border-radius:38% 0 0 38% / 50% 0 0 50%;transform:none}.arch-echo{inset:-110px 0 -110px -76px;border:0;border-left:2px solid #06752E;border-radius:38% 0 0 38% / 50% 0 0 50%;transform:none;opacity:.5}.hero-controls{position:absolute;z-index:2;right:32px;bottom:28px;width:min(460px,64%);box-sizing:border-box;padding:10px 12px 10px 20px !important;background:#FFFFFF;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.slide-msg{left:24%;right:48px;bottom:124px;text-align:left}}
+@media (min-width:1001px){.dome{display:none}.hero-grid{min-height:780px}.hero-media{position:absolute;top:0;right:0;bottom:0;width:50%}.hero-grid>div:first-child{position:relative;z-index:2;max-width:min(600px,43vw)}.hero-media .arch-wrap{position:absolute;inset:0}.arch{position:absolute;inset:0;height:auto;border-radius:38% 0 0 38% / 50% 0 0 50%;box-shadow:none}.arch-swoosh{inset:-60px 0 -60px -40px;border:0;border-left:26px solid #A9D86E;border-radius:38% 0 0 38% / 50% 0 0 50%;transform:none}.arch-echo{inset:-90px 0 -90px -56px;border:0;border-left:2px solid #06752E;border-radius:38% 0 0 38% / 50% 0 0 50%;transform:none;opacity:.5}.hero-controls{position:absolute;z-index:2;right:32px;bottom:28px;width:min(460px,64%);box-sizing:border-box;padding:10px 12px 10px 20px !important;background:#FFFFFF;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.slide-msg{left:24%;right:48px;bottom:124px;text-align:left}}
 @media (max-width:1000px){.hero-media .arch-wrap{margin:0 -32px;max-width:none}.arch{height:460px;aspect-ratio:auto;border-radius:50% 50% 0 0 / 14% 14% 0 0;box-shadow:none}.arch-swoosh{inset:-22px 0 auto 0;height:100%;border:0;border-top:16px solid #A9D86E;border-radius:50% 50% 0 0 / 14% 14% 0 0;transform:none}.arch-echo{inset:-50px 0 auto 0;height:100%;border:0;border-top:2px solid #06752E;border-radius:50% 50% 0 0 / 14% 14% 0 0;transform:none;opacity:.5}.slide-msg{text-align:left;left:32px;right:32px;bottom:32px}}
 </style>
 <style>[hidden]{display:none !important}</style>
@@ -303,7 +312,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="arch" role="region" aria-roledescription="carousel" aria-label="Why patients choose Green Valley">
 <div class="slide on" aria-hidden="false" style="opacity: 1">
 <img class="slide-img" src="images/slide1-surgeon-headlight.jpg" alt="" aria-hidden="true" style="filter: blur(22px) brightness(.6); transform: scale(1.2)">
-<img class="slide-img" src="images/slide1-surgeon-headlight.jpg" alt="Oral surgeon wearing a surgical headlight" style="object-fit: contain; object-position: 50% 16%">
+<img class="slide-img" src="images/slide1-surgeon-headlight.jpg" alt="Oral surgeon wearing a surgical headlight" style="object-fit: cover; object-position: 50% 30%">
 <div class="slide-scrim"></div>
 <p class="slide-msg">Doctor owned, with care that feels personal</p>
 </div>
